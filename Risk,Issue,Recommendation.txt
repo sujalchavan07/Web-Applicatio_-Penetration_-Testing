@@ -1,0 +1,5 @@
+Risk,Issue,Recommendation
+Medium,Missing Security Headers,Configure recommended HTTP security headers
+Low,Information Disclosure,Reduce server banner information
+Low,Cookie Security,Enable Secure HttpOnly SameSite
+Info,Robots.txt Found,Review exposed paths

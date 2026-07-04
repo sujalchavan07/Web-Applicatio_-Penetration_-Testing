@@ -1,0 +1,18 @@
+Web-Application-Penetration-Testing/
+│
+├── README.md
+├── setup.md
+├── testing_checklist.md
+├── reports/
+│   ├── zap_report.md
+│   ├── burp_report.md
+│   └── findings.csv
+├── screenshots/
+│   ├── juice_shop.png
+│   ├── zap_scan.png
+│   ├── burp_proxy.png
+│   ├── alerts.png
+│   └── report.png
+├── docker-compose.yml
+├── LICENSE
+└── .gitignore

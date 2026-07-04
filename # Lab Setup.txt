@@ -1,0 +1,25 @@
+# Lab Setup
+
+## Start the Demo Application
+
+```bash
+docker compose up -d
+```
+
+## Configure OWASP ZAP
+
+Proxy:
+
+Host: 127.0.0.1
+
+Port: 8080
+
+## Configure Burp Suite
+
+Proxy:
+
+127.0.0.1:8080
+
+Browse the demo application through the configured proxy.
+
+Run passive scanning first, then an automated scan if appropriate for the lab.

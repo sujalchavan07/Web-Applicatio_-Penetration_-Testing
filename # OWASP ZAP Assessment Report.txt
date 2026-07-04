@@ -1,0 +1,56 @@
+# OWASP ZAP Assessment Report
+
+## Target
+
+Authorized Demo Application
+
+## Summary
+
+| Risk | Count |
+|------|------:|
+| High | 0 |
+| Medium | 2 |
+| Low | 5 |
+| Informational | 9 |
+
+## Example Findings
+
+### Missing Security Headers
+
+Risk: Medium
+
+Description
+
+Some recommended HTTP security headers were not present.
+
+Recommendation
+
+Implement appropriate security headers to improve browser-side protections.
+
+---
+
+### Information Disclosure
+
+Risk: Low
+
+Description
+
+The application reveals server version information.
+
+Recommendation
+
+Limit unnecessary version information in HTTP responses.
+
+---
+
+### Cookie Attributes
+
+Risk: Low
+
+Description
+
+Session cookies are missing recommended security attributes.
+
+Recommendation
+
+Use Secure, HttpOnly, and SameSite where appropriate.

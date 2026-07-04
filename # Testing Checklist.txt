@@ -1,0 +1,43 @@
+# Testing Checklist
+
+## Information Gathering
+
+- Site Map
+- Directories
+- Forms
+- Parameters
+
+## Authentication
+
+- Login page reviewed
+- Session handling observed
+- Logout functionality verified
+
+## Input Validation
+
+- User input reviewed
+- Error handling reviewed
+
+## Security Headers
+
+- Content Security Policy
+- X-Frame-Options
+- X-Content-Type-Options
+- Strict-Transport-Security
+
+## Cookies
+
+- HttpOnly
+- Secure
+- SameSite
+
+## HTTPS
+
+- TLS enabled
+- Valid certificate
+
+## Reporting
+
+- Risk level
+- Description
+- Recommendation

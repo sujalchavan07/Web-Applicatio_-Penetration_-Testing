@@ -1,0 +1,41 @@
+# Project 3: Web Application Penetration Testing
+
+## Objective
+
+This project demonstrates how to perform web application security testing using OWASP ZAP or Burp Suite against an authorized demo application.
+
+## Tools Used
+
+- OWASP ZAP
+- Burp Suite Community Edition
+- Docker
+- OWASP Juice Shop (or another intentionally vulnerable demo app)
+
+## Topics Covered
+
+- Proxy-based testing
+- Passive scanning
+- Automated scanning
+- HTTP request and response analysis
+- OWASP Top 10 awareness
+- Security reporting
+
+## Project Workflow
+
+1. Start the demo application.
+2. Configure the proxy.
+3. Browse the application through the proxy.
+4. Run a passive or automated scan.
+5. Review findings.
+6. Document risks and remediation.
+
+## Learning Outcomes
+
+- Understand common web application weaknesses.
+- Learn how security testing tools identify potential issues.
+- Practice interpreting security findings.
+- Write professional vulnerability reports.
+
+## Disclaimer
+
+Use this project only with applications you own or are explicitly authorized to test.
